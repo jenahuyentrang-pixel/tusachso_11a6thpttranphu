@@ -1,0 +1,2 @@
+@'
+<div class="hero-cream"><div class="eyebrow">DISCOVER • PRESERVE • CONNECT</div><div><h2 data-vi="T? sách s? 11A6" data-en="11A6 Digital Library">T? sách s? 11A6</h2><p data-vi="T? hào di s?n Qu?ng Ninh – Tru?ng THPT Tr?n Phú (Móng Cái 2)." data-en="Quang Ninh Heritage – Tran Phu High School.">T? hào di s?n Qu?ng Ninh – Tru?ng THPT Tr?n Phú (Móng Cái 2).</p></div><div class="photo-box"><img src="11a6.jpg" alt="11A6" /><span class="photo-badge">11A6 • THPT Tr?n Phú</span></div></div>

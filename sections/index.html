@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dấu ấn 11A6 — Ebook</title>
+  <style>
+    :root{--bg:#fbf6ee;--card:#fff;--ink:#16165A;--muted:#5d6085;--pink:#d65b8c;--line:rgba(22,22,90,.13)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+    .wrap{max-width:980px;margin:28px auto;padding:0 18px 56px}
+    .hero{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 36px rgba(22,22,90,.07)}
+    .tag{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+    h1{margin:8px 0 8px;font-size:clamp(24px,4vw,34px);line-height:1.2}
+    .lead{margin:0;color:var(--muted)}
+    .bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn,.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none}
+    .btn{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .chip.active{background:#f7e4ec;border-color:var(--pink);color:#8c2248}
+    .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin-top:18px}
+    .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:18px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+    .meta{font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:10px}
+    .warn{background:#fff3f7;border:1px dashed var(--pink);color:#8c2248;padding:12px 14px;border-radius:12px;font-weight:700;font-size:13px}
+    video,img{width:100%;border-radius:14px;background:#fcf9f3}
+    video{max-height:320px;background:#141736}
+    img{max-height:360px;object-fit:contain}
+    [hidden]{display:none !important}
+    @media print{.bar,.chip{display:none}body{background:#fff}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="tag">11A6 • THPT Trần Phú • Ebook chuyên đề</div>
+      <h1>Dấu ấn 11A6: Đọc – Vẽ – Kể chuyện quê hương</h1>
+      <p class="lead">Tuyển tập cảm nhận sách của lớp, video giới thiệu sách đạt giải Nhất và tranh vẽ Quảng Ninh đạt giải Khuyến khích.</p>
+      <div class="bar">
+        <button type="button" class="btn" onclick="window.print()">In / Lưu PDF</button>
+        <button type="button" class="chip active" data-filter="all">Tất cả</button>
+        <button type="button" class="chip" data-filter="reviews">3 bài review</button>
+        <button type="button" class="chip" data-filter="media">Video & Tranh</button>
+      </div>
+    </header>
+
+    <section id="sec-reviews" class="grid3" aria-label="3 bài review sách">
+      <article class="card">
+        <div class="tag">Bài review 01</div>
+        <h2 style="margin:6px 0 4px;font-size:19px">Tôi thấy hoa vàng trên cỏ xanh</h2>
+        <div class="meta">Bùi Quỳnh Anh — 11A6</div>
+        <p>Nếu có một cuốn sách khiến tôi muốn sống chậm lại để cảm nhận những điều bình dị xung quanh, thì đó chính là “Tôi thấy hoa vàng trên cỏ xanh” của nhà văn Nguyễn Nhật Ánh. Cuốn sách đã đưa tôi đến với một miền quê nghèo miền Trung, nơi có những đứa trẻ hồn nhiên với những trò nghịch ngợm tuổi thơ và cả những câu chuyện giản dị mà đáng nhớ.</p>
+        <p>Cuốn sách xoay quanh cuộc sống của hai anh em Thiều và Tường với những vui buồn, giận hờn và cả những rung động đầu đời. Điều khiến tôi ấn tượng nhất không phải là một câu chuyện quá đặc biệt hay những tình tiết bất ngờ, mà chính là cách tác giả kể về tuổi thơ chân thật đến mức khiến người đọc có cảm giác như đang nhìn thấy một phần kí ức của mình trong đó. Đặc biệt, tình cảm trong sáng, giàu lòng yêu thương của Tường khiến tôi vô cùng xúc động. Qua từng trang sách, tôi nhận ra rằng tình thân, sự bao dung và lòng tốt đôi khi được thể hiện từ những điều nhỏ bé, giản dị nhất.</p>
+        <p style="margin-bottom:0">Sau khi đọc xong, tôi cảm thấy vừa vui, vừa có chút tiếc nuối và bâng khuâng. Cuốn sách khiến tôi trân trọng hơn những ngày tháng tuổi thơ, những người thân yêu và cả những điều bình thường mà đôi khi mình vô tình bỏ quên. Với tôi, “Tôi thấy hoa vàng trên cỏ xanh” không chỉ là một cuốn sách hay mà còn là một khoảng trời kí ức thật đẹp.</p>
+      </article>
+
+      <article class="card">
+        <div class="tag">Bài review 02</div>
+        <h2 style="margin:6px 0 4px;font-size:19px">Cây cam ngọt của tôi</h2>
+        <div class="meta">Nguyễn Phạm Yến Nhi — 11A6</div>
+        <p style="margin-bottom:0">Tuổi thơ vốn dĩ phải là miền kí ức trong trẻo, nơi được dệt nên bằng tình yêu thương và sự chở che của gia đình, thế nhưng không phải tuổi thơ nào cũng được nuôi dưỡng bằng những điều dịu dàng như thế. Trong “Cây cam ngọt của tôi”, nhà văn José Mauro de Vasconcelos đã đưa người đọc đến với thế giới của Zezé - một cậu bé 5 tuổi, sinh ra trong một gia đình đông con, nghèo khó, có người cha thất nghiệp và người mẹ vất vả mưu sinh. Giữa những nóng giận và áp lực mưu sinh của người lớn, em phải mang những tổn thương vượt quá tuổi non nớt. Nhưng Zezé đặc biệt là một đứa trẻ thông minh, nhạy cảm, giàu trí tưởng tượng nhưng đôi khi cậu nghịch ngợm đến mức người lớn chỉ nhìn thấy phần gây rắc rối của cậu. Sau khi chuyển đến ngôi nhà mới, Zezé đã tìm thấy người bạn tâm giao là cây cam nhỏ sau nhà tên Minguinho để giãi bày tâm sự thầm kín nhất, rồi tìm thấy ở ông Bồ nơi một tình yêu thương chân thành, dịu dàng và không phán xét. Nếu cây cam nhỏ là nơi trú ngụ của trí tưởng tượng thì ông Bồ chính là minh chứng cho sức mạnh của tình người, giúp cậu bé lần đầu hiểu thế nào là được yêu thương. Rồi cả hai nơi trú ẩn đấy đều biến mất, buộc cậu phải bước ra khỏi nỗi đau. “Cây cam ngọt của tôi” không chỉ là một câu chuyện buồn của trẻ em mà nó còn nói về sức mạnh của trí tưởng tượng mà nó còn nhắc người lớn về một điều quan trọng hơn: đừng bắt trẻ em phải dùng trí tưởng tượng để bù đắp cho sự thiếu vắng yêu thương ngoài đời thật. Khép lại trang sách, tôi vẫn day dứt trước một tuổi thơ đã phải đi qua quá nhiều mất mát, nhưng cũng tìm thấy niềm tin vào những điều tử tế mà con người có thể trao cho nhau. Bởi sau tất cả, điều làm nên ý nghĩa của một cuộc đời không chỉ là những gì ta đã trải qua, mà còn là tình yêu thương ta từng nhận được và trao đi.</p>
+      </article>
+
+      <article class="card">
+        <div class="tag">Bài review 03</div>
+        <h2 style="margin:6px 0 4px;font-size:19px">Tuổi thơ dữ dội</h2>
+        <div class="meta">Trần Yến Chi — 11A6</div>
+        <div class="warn">Phần bạn gửi cho Trần Yến Chi đang bị dán lặp nội dung “Cây cam ngọt của tôi”. Hãy dán nội dung review thật của “Tuổi thơ dữ dội” vào đây.</div>
+      </article>
+    </section>
+
+    <section id="sec-media" class="grid2" aria-label="Video và Tranh">
+      <article class="card">
+        <div class="tag">Giải Nhất • Video</div>
+        <h2 style="margin:6px 0 8px;font-size:19px">Video giới thiệu sách</h2>
+        <video controls playsinline preload="metadata" src="../assets/video-giai-nhat.mp4"></video>
+        <div class="meta" style="margin:8px 0 0">Đổi <code>src</code> sang tên file video thật trong <code>assets/</code>.</div>
+      </article>
+
+      <article class="card">
+        <div class="tag">Giải Khuyến khích • Tranh vẽ</div>
+        <h2 style="margin:6px 0 8px;font-size:19px">Quảng Ninh qua nét vẽ</h2>
+        <img alt="Tranh vẽ Quảng Ninh đạt giải Khuyến khích" src="../assets/11a6.jpg">
+        <div class="meta" style="margin:8px 0 0">Đổi <code>src</code> sang file tranh thật nếu không phải <code>11a6.jpg</code>.</div>
+      </article>
+    </section>
+  </div>
+
+  <script>
+    document.querySelectorAll(".chip").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = btn.getAttribute("data-filter");
+        document.querySelectorAll(".chip").forEach(function (b) { b.classList.toggle("active", b === btn); });
+        document.getElementById("sec-reviews").hidden = (f === "media");
+        document.getElementById("sec-media").hidden = (f === "reviews");
+      });
+    });
+  </script>
+</body>
+</html>

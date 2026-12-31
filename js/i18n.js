@@ -1,0 +1,1 @@
+﻿function setLang(lang,btn){ document.querySelectorAll(".lang-btn").forEach(b=>b.classList.remove("active")); btn.classList.add("active"); document.querySelectorAll("[data-vi]").forEach(el=>el.textContent=el.getAttribute("data-"+lang)); }
